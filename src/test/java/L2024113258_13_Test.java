@@ -99,7 +99,7 @@ public class L2024113258_13_Test {
      */
     @Test
     public void testExample1() {
-        assertSorted(new int[]{2, 0, 2, 1, 1, 0}, new int[]{0, 1, 1, 2, 2, 2});
+        assertSorted(new int[]{2, 0, 2, 1, 1, 0}, new int[]{0, 0, 1, 1, 2, 2});
     }
 
     /**
